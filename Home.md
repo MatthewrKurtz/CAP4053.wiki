@@ -1,6 +1,6 @@
 Welcome to the CAP4053 wiki!
 
-### Project Proposal
+##### Project Proposal
 
 * Top-Down Dungeon Crawler Shooter
 * Procedurally generated dungeon layout
@@ -9,4 +9,12 @@ Welcome to the CAP4053 wiki!
 * Each dungeon has a BIG BOI boss at the end of the dungeon
 * Beat all 7 of the seven deadly sins and the devil to win
 
-### Week 1 (2/2 - 2/8)
+
+
+
+#### Week 1 (2/2 - 2/8)
+## Matt
+
+## Jordan
+
+## Leehe
