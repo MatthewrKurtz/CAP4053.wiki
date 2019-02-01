@@ -1,6 +1,6 @@
 Welcome to the CAP4053 wiki!
 
-##### Project Proposal
+### Project Proposal
 
 * Top-Down Dungeon Crawler Shooter
 * Procedurally generated dungeon layout
@@ -12,7 +12,7 @@ Welcome to the CAP4053 wiki!
 
 
 
-#### Week 1 (2/2 - 2/8)
+### Week 1 (2/2 - 2/8)
 ## Matt
 
 ## Jordan
