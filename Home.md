@@ -23,6 +23,7 @@ ________________________________________________________________________________
 # Week 1 (2/2 - 2/8)
 
 ### Matt
+Made foundation to work off of, including base character class, player movement, weapon, projectile, an enemy that can move towards you and does damage to you, which is then recorded in your health bar UI element. A scoring system based on the enemies killed, implemented player walking animations and enemy running animations.
 
 ### Jordan
 
