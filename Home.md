@@ -27,4 +27,6 @@ Made foundation to work off of, including base character class, player movement,
 
 ### Jordan
 Completed prototypes for three basic enemy AI. These AI include a standard charger, a stand still turret, and a patrol enemy. The charger simply follows and melee attacks the player. The turret stays in one location and fires projectiles at the player. The patrol enemy move to randomly generated points on the map and fires projectiles at the player from those locations. In progress of incorporating these elements into working game. In the near future will be animating these enemies and their actions.
+
 ### Leehe
+Created basic two rooms, still figuring out a way to transition between rooms. I will be looking into a way to create an anchor in each room, and once the main character steps into the next room, the camera will switch to that anchor. I am also looking into a way to block off the rooms exit until a switch is stepped on. This will make it easier to create the condition to open the door once all enemies in the room are killed. I will continue designing basic rooms with different kinds of exits.
