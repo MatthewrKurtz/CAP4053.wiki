@@ -26,5 +26,5 @@ ________________________________________________________________________________
 Made foundation to work off of, including base character class, player movement, weapon, projectile, an enemy that can move towards you and does damage to you, which is then recorded in your health bar UI element. A scoring system based on the enemies killed, implemented player walking animations and enemy running animations.
 
 ### Jordan
-
+Completed prototypes for three basic enemy AI. These AI include a standard charger, a stand still turret, and a patrol enemy. The charger simply follows and melee attacks the player. The turret stays in one location and fires projectiles at the player. The patrol enemy move to randomly generated points on the map and fires projectiles at the player from those locations. In progress of incorporating these elements into working game. In the near future will be animating these enemies and their actions.
 ### Leehe
