@@ -37,7 +37,7 @@ ________________________________________________________________________________
 # Week 2 (2/9 - 2/15)
 
 ### Matt
-
+Implemented Interaction System, and extended it to make the Items and Inventory systems, allowing for objects to be detected by the Hero, picked up and stored in the inventory, and switch between items (currently implemented with two different guns the player can switch between) by accessing them through the inventory.
 
 ### Jordan
 Finished the functionality of the patrol enemy. This enemy picks a random point to move to and shoots in a turret-like fashion from the point. See the implementation below.
