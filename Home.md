@@ -41,7 +41,10 @@ ________________________________________________________________________________
 
 ### Jordan
 Focused on finishing the functionality of the patrol enemy. This enemy picks a random point to move to and shoots in a turret-like fashion from the point. See the implementation below.
-![](https://slack-files.com/TF8F3BQDD-FG5E1NSHF-4c1497838f)
+
+[img](https://slack-files.com/TF8F3BQDD-FG5E1NSHF-4c1497838f)
+
+![img](https://slack-files.com/TF8F3BQDD-FG5E1NSHF-4c1497838f)
 
 
 ### Leehe
