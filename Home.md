@@ -40,11 +40,10 @@ ________________________________________________________________________________
 
 
 ### Jordan
-Focused on finishing the functionality of the patrol enemy. This enemy picks a random point to move to and shoots in a turret-like fashion from the point. See the implementation below.
+Finished the functionality of the patrol enemy. This enemy picks a random point to move to and shoots in a turret-like fashion from the point. See the implementation below.
 
 [img](https://slack-files.com/TF8F3BQDD-FG5E1NSHF-4c1497838f)
 
-![img](https://slack-files.com/TF8F3BQDD-FG5E1NSHF-4c1497838f)
-
+Talked with Matt about making the Enemy Blueprint and the Projectile Blueprint more generic. Also discussed different behaviors that most enemies will have implemented (movement, rotation, speed, projectiles, etc). I will focus on creating this new base blueprint with functions that all enemies should have. Then, I will extend this base blueprint into the different types of enemies. I will also focus on making types for these enemies, so that they can have elemental damage.
 
 ### Leehe
