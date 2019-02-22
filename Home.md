@@ -59,3 +59,6 @@ Worked on creating the rooms and doors as a blueprint class in order to make an 
 
 ### Jordan
 Completed the generic enemy and expanded on the capabilities of the original enemy. All functionality of enemies will be included in the generic enemy and will be tied to boolean or switch values. When implementing a specific enemy type, a child of the generic enemy can be made and the boolean/switches can be turned on or off. Also gave additional variables and rotating ability.
+
+### Matthew
+Started work on Boss Ai, Worked on UI to display which guns you can switch to. Planned out classes and structures to be used for data driven development implementation. 
