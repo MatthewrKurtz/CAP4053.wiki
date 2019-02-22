@@ -47,9 +47,12 @@ Finished the functionality of the patrol enemy. This enemy picks a random point 
 Talked with Matt about making the Enemy Blueprint and the Projectile Blueprint more generic. Also discussed different behaviors that most enemies will have implemented (movement, rotation, speed, projectiles, etc). I will focus on creating this new base blueprint with functions that all enemies should have. Then, I will extend this base blueprint into the different types of enemies. I will also focus on making types for these enemies, so that they can have elemental damage.
 
 ### Leehe
-Worked on creating
+Still struggling to work with the camera, but getting a hang of getting some transition to work. Need to have an event happen upon collision with a sort of trigger, so that when the player crosses to another room, the camera moves. Also trying to get a basic default class for rooms to make room spawning easier.
 
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
 
 # Week 3 (2/16 - 2/22)
+
+### Leehe
+Worked on creating the rooms and doors as a blueprint class in order to make an easier implementation of spawning them. There is now a static mesh that is set up with all the walls, excluding the doors. Working on having the doors disappear when the enemies within the room die. Currently having an issue where I need the adjacent doors to also disappear.
