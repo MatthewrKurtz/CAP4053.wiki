@@ -56,3 +56,6 @@ ________________________________________________________________________________
 
 ### Leehe
 Worked on creating the rooms and doors as a blueprint class in order to make an easier implementation of spawning them. There is now a static mesh that is set up with all the walls, excluding the doors. Working on having the doors disappear when the enemies within the room die. Currently having an issue where I need the adjacent doors to also disappear.
+
+### Jordan
+Completed the generic enemy and expanded on the capabilities of the original enemy. All functionality of enemies will be included in the generic enemy and will be tied to boolean or switch values. When implementing a specific enemy type, a child of the generic enemy can be made and the boolean/switches can be turned on or off. Also gave additional variables and rotating ability.
