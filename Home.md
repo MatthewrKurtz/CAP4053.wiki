@@ -47,3 +47,9 @@ Finished the functionality of the patrol enemy. This enemy picks a random point 
 Talked with Matt about making the Enemy Blueprint and the Projectile Blueprint more generic. Also discussed different behaviors that most enemies will have implemented (movement, rotation, speed, projectiles, etc). I will focus on creating this new base blueprint with functions that all enemies should have. Then, I will extend this base blueprint into the different types of enemies. I will also focus on making types for these enemies, so that they can have elemental damage.
 
 ### Leehe
+Worked on creating
+
+_____________________________________________________________________________________________________________________
+_____________________________________________________________________________________________________________________
+
+# Week 3 (2/16 - 2/22)
