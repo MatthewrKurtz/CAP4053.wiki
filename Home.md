@@ -62,3 +62,16 @@ Completed the generic enemy and expanded on the capabilities of the original ene
 
 ### Matthew
 Started work on Boss Ai, Worked on UI to display which guns you can switch to. Planned out classes and structures to be used for data driven development implementation. 
+
+_____________________________________________________________________________________________________________________
+_____________________________________________________________________________________________________________________
+
+# Week 3 (2/22 - 3/1)
+
+### Leehe
+
+
+### Jordan
+
+
+### Matthew
