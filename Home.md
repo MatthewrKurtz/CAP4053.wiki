@@ -55,7 +55,7 @@ ________________________________________________________________________________
 # Week 3 (2/16 - 2/22)
 
 ### Leehe
-Worked on creating the rooms and doors as a blueprint class in order to make an easier implementation of spawning them. There is now a static mesh that is set up with all the walls, excluding the doors. Working on having the doors disappear when the enemies within the room die. Currently having an issue where I need the adjacent doors to also disappear.
+Worked on creating the rooms and doors as a blueprint class in order to make an easier implementation of spawning them. There is now a static mesh that is set up with all the walls, excluding the doors. Working on having the doors disappear when the enemies within the room die. Currently having an issue where I need the adjacent doors to also disappear. Also thanks to some help from Matt, I finally got the camera to work so that whenever the player hits a trigger box that is native to the room, the camera would switch into that room.
 
 ### Jordan
 Completed the generic enemy and expanded on the capabilities of the original enemy. All functionality of enemies will be included in the generic enemy and will be tied to boolean or switch values. When implementing a specific enemy type, a child of the generic enemy can be made and the boolean/switches can be turned on or off. Also gave additional variables and rotating ability.
@@ -66,10 +66,25 @@ Started work on Boss Ai, Worked on UI to display which guns you can switch to. P
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
 
-# Week 3 (2/22 - 3/1)
+# Week 3 (2/23 - 3/1)
 
 ### Leehe
+Got the doors to destroy their adjacent doors whenever they get destroyed. Basically had them find the closest door actor and destroy the closest one that was also within range. Messed around with the room and doors more to try and streamline how they get destroyed, so that they can intuitively destroy the doors to any adjacent rooms when all the enemies in the room are dead. I tried using a similar implementation as what I did with the doors, where the current room would find the closest room actors that are within range of being adjacent. Then depending on whether or not the rooms' x or y components were negative or positive when subtracted from the current room location, that would determine the direction of the room relative to the current room and the current room would save an array of door actors to destroy later on. I ended up running into roadblocks and couldn't get it to work properly, so streamlining got scrapped for first playable :( Hopefully it will work better in C++.
+On the other hand, I had a great fun experience with testing out meshes from Mixamo in Unreal Engine!
+![Help me I'm scared](https://imgur.com/8NdS7kJ)
 
+### Jordan
+
+
+### Matthew
+
+_____________________________________________________________________________________________________________________
+_____________________________________________________________________________________________________________________
+
+# Week 4 (3/2 - 3/8)
+
+### Leehe
+Created a [Main Menu](https://imgur.com/0wXYhyi) and Pause Menu. Had to adjust the in game UI to appear when entering the level since it would appear on the main menu as well. Also had to work on fixing the game mode inputs whenever switching from the main menu (UI input mode) to the level1 (game input mode). Tried messing with Mixamo more but nothing fruitful was done that could be pulled into master. Finished created the basic Level 1 and got it to open the proper doors when the enemies in the room are destroyed, although it is still not fully streamlined: [Video](https://imgur.com/Zlrh6ti). Jordan found some great free assets on the Epic Games Marketplace that I plan to try using on the level map.
 
 ### Jordan
 
