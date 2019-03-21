@@ -78,6 +78,22 @@ On the other hand, I had a great fun experience with testing out meshes from Mix
 
 
 ### Matthew
+Completed 5 different weapons that have their own ways of firing, those being:
+Charge Shot: fires after the trigger has been pulled for x amount of seconds, firing a big, high damage projectile
+Homing Missile: Shoots pellet projectiles that go towards the nearest enemycharacter (by getting all actors of class)
+Assault Rifle: Classic rapid fire 
+Shotgun: Fires bullets in a cone, the size of the cone and the amount of bullets can be changed, currently picks                                  random points within the cone for each projectile, need to revise so that the spread is even
+Trident: Fires 3 projectiles, one directly where aimed, and another 2 at an angle plus or minus an desired cone angle
+
+Worked on the Boss Ai, making three phases that it goes through, based on the percentage of health that it has left. 
+Phase 1) Sweep: Moves arm left and right across the screen
+Phase 2) PointAndShoot: Aim at the player and fire a BIG projectile every x seconds
+Phase 3) Jab: Aim at the player and move arm quickly in that direction, having a longer reset time than jab time so the player can react
+
+Created Health Potion Pickup that restores x amount of health to the player when interacted with.
+
+
+
 
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
@@ -91,3 +107,4 @@ Created a [Main Menu](https://imgur.com/0wXYhyi) and Pause Menu. Had to adjust t
 
 
 ### Matthew
+Handled github merge conflicts, github doesn't like working with blueprints, so all casting nodes had to be manually replaced, as well as any variable defaults that are necessary. Created "Cheat Codes" to give the player health and switch to different weapons for testing and demonstration purposes.
