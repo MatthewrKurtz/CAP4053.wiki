@@ -108,3 +108,57 @@ Created a [Main Menu](https://imgur.com/0wXYhyi) and Pause Menu. Had to adjust t
 
 ### Matthew
 Handled github merge conflicts, github doesn't like working with blueprints, so all casting nodes had to be manually replaced, as well as any variable defaults that are necessary. Created "Cheat Codes" to give the player health and switch to different weapons for testing and demonstration purposes.
+
+
+_____________________________________________________________________________________________________________________
+_____________________________________________________________________________________________________________________
+
+# Week 5 (3/9 - 3/15)
+SPRING BREAKKKK
+
+### Leehe
+Tried looking into tutorials on converting blueprints into C++, and writing C++ for the game, but didn't make progress due to lack of internet at home.
+
+### Jordan
+
+
+### Matthew
+
+_____________________________________________________________________________________________________________________
+_____________________________________________________________________________________________________________________
+
+# Week 6 (3/16 - 3/22)
+
+### Leehe
+
+
+### Jordan
+
+
+### Matthew
+
+_____________________________________________________________________________________________________________________
+_____________________________________________________________________________________________________________________
+
+# Week 7 (3/23 - 3/29)
+
+### Leehe
+
+
+### Jordan
+
+
+### Matthew
+_____________________________________________________________________________________________________________________
+_____________________________________________________________________________________________________________________
+
+# Week 8 (3/30 - 4/5)
+
+### Leehe
+Created a more visually pleasing static mesh for each room that also fits the whole camera sight. Also created the lose state UI and implemented it to appear when the player dies.
+
+
+### Jordan
+
+
+### Matthew
