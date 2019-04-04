@@ -130,6 +130,7 @@ ________________________________________________________________________________
 # Week 6 (3/16 - 3/22)
 
 ### Leehe
+Downloaded dungeons assets to use for the rooms.
 
 
 ### Jordan
@@ -143,6 +144,7 @@ ________________________________________________________________________________
 # Week 7 (3/23 - 3/29)
 
 ### Leehe
+Installed and linked Github Desktop.
 
 
 ### Jordan
