@@ -157,7 +157,19 @@ ________________________________________________________________________________
 # Week 8 (3/30 - 4/5)
 
 ### Leehe
-Created a more visually pleasing static mesh for each room that also fits the whole camera sight. Also created the lose state UI and implemented it to appear when the player dies.
+Created a more visually pleasing static mesh for each room that also fits the whole camera sight. Used the dungeon assets pack. Also created the lose state UI and implemented it to appear when the player dies.
+
+
+### Jordan
+
+
+### Matthew
+_____________________________________________________________________________________________________________________
+_____________________________________________________________________________________________________________________
+
+# Week 9 (4/6 - 4/12)
+
+### Leehe
 
 
 ### Jordan
