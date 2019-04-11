@@ -75,7 +75,14 @@ On the other hand, I had a great fun experience with testing out meshes from Mix
 [Help me I'm scared](https://imgur.com/8NdS7kJ)
 
 ### Jordan
+Completed 5 types of enemies which include:
+Charger: Chases player down and does a melee attack
+Patrol: Moves to random waypoints and begins to shoot from that location
+Explosive: Chases player down and explodes
+Swarm: Smaller, faster, and weaker version of charger who attacks in groups
+Teleport: Teleports to random waypoints and begins to shoot from that location
 
+We have decided that instead of creating different enemy types by making children of the parent class, an easier way to move forward was to make use of enums. Enemies would be created with certain abilities based on an EnemyType Enum. This allows for us to keep all the functionality of the enemy in one blueprint instead of spreading them across many children. This is useful for debugging purposes but also useful for playtesting purposes. ("_What if the patrol enemy also had a melee attack?_")
 
 ### Matthew
 Completed 5 different weapons that have their own ways of firing, those being:
