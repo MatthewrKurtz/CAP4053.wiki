@@ -201,6 +201,6 @@ ________________________________________________________________________________
 
 
 ### Jordan
-
+Merged in animation changes into the master branch. Spent lots of time on the AI presentation this week.
 
 ### Matthew
