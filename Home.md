@@ -111,7 +111,10 @@ ________________________________________________________________________________
 Created a [Main Menu](https://imgur.com/0wXYhyi) and Pause Menu. Had to adjust the in game UI to appear when entering the level since it would appear on the main menu as well. Also had to work on fixing the game mode inputs whenever switching from the main menu (UI input mode) to the level1 (game input mode). Tried messing with Mixamo more but nothing fruitful was done that could be pulled into master. Finished created the basic Level 1 and got it to open the proper doors when the enemies in the room are destroyed, although it is still not fully streamlined: [Video](https://imgur.com/Zlrh6ti). Jordan found some great free assets on the Epic Games Marketplace that I plan to try using on the level map.
 
 ### Jordan
+Completed work on an additional enemy called Fast Horizontal, _at the moment...___
+Fast horizontal works by swiping fast across the horizontal axis and moving slowly across the vertical axis. The idea is that the enemy would most likely not hit you, but if he does it is a large amount of damage.
 
+Assisted with merging issues on gitHub.
 
 ### Matthew
 Handled github merge conflicts, github doesn't like working with blueprints, so all casting nodes had to be manually replaced, as well as any variable defaults that are necessary. Created "Cheat Codes" to give the player health and switch to different weapons for testing and demonstration purposes.
