@@ -181,7 +181,15 @@ Created a more visually pleasing static mesh for each room that also fits the wh
 
 
 ### Jordan
+Figured out how to take mixamo assets and complete an animation blueprint for each of the enemies. This means we can play animations on command (run when moving forward, fall back if dead, etc.) 
 
+Created animation blueprints for all working characters.
+
+Added a new enemy that is a turret, as per Matt's request. Just a simpler version of the patrol/teleport enemy.
+
+Removed all magic numbers from enemy's behavior as much progress has been made to the rooms. Originally, I was using magic numbers because we did not have more than one room and we did not have a grid system to pull locations from the room. Need to test the enemies more with this new change to their behavior.
+
+Testing day was awesome! Did not get to add all my changes, but was psyched to hear the feedback from everyone.
 
 ### Matthew
 _____________________________________________________________________________________________________________________
