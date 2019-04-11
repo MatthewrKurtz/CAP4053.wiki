@@ -164,6 +164,10 @@ Installed and linked Github Desktop.
 
 
 ### Jordan
+Did lots of research into assets, including character models, animations, sounds, and images. Created a living document with links to assets that I thought would work well with our game. Great resources were found on [Kenney](https://www.kenney.nl/). 
+
+Additionally learned if it is feasible to bring a mixamo character into Unreal. It is not intuitive, but after some testing and troubleshooting, I was able to find a method that would allow us to bring in any mixamo character with any amount of animations.
+
 
 
 ### Matthew
