@@ -139,6 +139,9 @@ Tried looking into tutorials on converting blueprints into C++, and writing C++ 
 Looked into new methods for source control, including perforce and bitbucket.
 
 ### Matthew
+Attempted to convert blueprint files into C++ equivalent. Learning C++ with the bloat of Unreal added difficulty. Also there is not a one-to-one translation between the functions used in blueprints to the functions that are available through C++. The documentation on utilizing C++ with Unreal was poor enough to where every time I tried to search for a function, I had to comb through many results of how to do it in blueprints before finding something relating to C++.
+
+TL;DR: Attempted to convert to C++ to work, but didn't have the time or resources to make it happen.
 
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
@@ -153,6 +156,7 @@ Downloaded dungeons assets to use for the rooms.
 Found new methodology for our source control that I believe will work for the rest of the class. GitHub Desktop allows for us to easily see which files we want to keep when merging, making that process much easier. Additionally, setting up Unreal's Source Control connection so that we can compare our local blueprint to the blueprint in the gitHub repository. This should help when we are not sure which blueprint is the most up to date, as we had lots of confusion with that.
 
 ### Matthew
+Changed rooms from being all individual subclasses with each door combination into a single class which can change which doors open based on an enumeration. Also changed the weapon pickups, which had the same subclass implementation as rooms, into a single class whose properties change based on an enumeration of which type of weapon pickup it is (Shotgun, Assault Rifle, Charge Shot, etc.). 
 
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
@@ -171,6 +175,9 @@ Additionally learned if it is feasible to bring a mixamo character into Unreal. 
 
 
 ### Matthew
+
+Rooms now have a "Grid" of points which are all the locations in which something can be spawned. Is currently an 11x11 grid (An odd number so we can put something exactly in the middle if desired). 
+Rooms and Items are now data driven utilitizing Unreal's Data Tables. Relevant properties that can be changed for weapons are: Damage, Fire Rate, Spread, and Projectile Type. Items can be given a value, and specified which type of item they are (Either health potion or one of the various weapon pickups) can change their value (For health pickups, this changes the amount of health that is restored) and what the type of item they drop is.
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
 
@@ -192,6 +199,8 @@ Removed all magic numbers from enemy's behavior as much progress has been made t
 Testing day was awesome! Did not get to add all my changes, but was psyched to hear the feedback from everyone.
 
 ### Matthew
+Implemented data driven rooms with data tables, we are now able to create an entire room through a JSON file. Created numerous room layouts for testing day in order to demonstrate the key points of the game. 
+Created a grid in MS Paint to help visualize the room layout before being coded into the room layout JSON. Each room can select from a "Room Layout" Enumeration, allowing for quickly designing the level from room to room and control the pacing and difficulty of the game. Rooms can currently only spawn in the charger and turret types of enemies (Currently I made a tempory implementation of turret for testing day). Talked to Jordan about how to get information to enemies that require more information about the world (For example, the patrol enemy who navigates between a set of given points).
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
 
@@ -204,6 +213,7 @@ ________________________________________________________________________________
 Merged in animation changes into the master branch. Spent lots of time on the AI presentation this week.
 
 ### Matthew
+Added in obstacles and destructable obstacles that have a chance to drop health potions
 
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
