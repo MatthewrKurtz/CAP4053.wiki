@@ -149,7 +149,7 @@ ________________________________________________________________________________
 # Week 6 (3/16 - 3/22)
 
 ### Leehe
-Downloaded dungeons assets to use for the rooms.
+Downloaded dungeons assets to use for the rooms, also looked for more assets for characters. Started messing around and trying to create the new dungeon static mesh.
 
 
 ### Jordan
@@ -164,7 +164,7 @@ ________________________________________________________________________________
 # Week 7 (3/23 - 3/29)
 
 ### Leehe
-Installed and linked Github Desktop.
+Installed and linked Github Desktop, while also messing around more with assets.
 
 
 ### Jordan
@@ -184,7 +184,7 @@ ________________________________________________________________________________
 # Week 8 (3/30 - 4/5)
 
 ### Leehe
-Created a more visually pleasing static mesh for each room that also fits the whole camera sight. Used the dungeon assets pack. Also created the lose state UI and implemented it to appear when the player dies.
+Created a more visually pleasing static mesh for each room that also fits the whole camera sight. Used the dungeon assets pack. Also created the lose state UI and implemented it to appear when the player dies. Ran into a strange bug where when you use the pause menu, the health and score UI widget disappears.
 
 
 ### Jordan
@@ -200,14 +200,14 @@ Testing day was awesome! Did not get to add all my changes, but was psyched to h
 
 ### Matthew
 Implemented data driven rooms with data tables, we are now able to create an entire room through a JSON file. Created numerous room layouts for testing day in order to demonstrate the key points of the game. 
-Created a grid in MS Paint to help visualize the room layout before being coded into the room layout JSON. Each room can select from a "Room Layout" Enumeration, allowing for quickly designing the level from room to room and control the pacing and difficulty of the game. Rooms can currently only spawn in the charger and turret types of enemies (Currently I made a tempory implementation of turret for testing day). Talked to Jordan about how to get information to enemies that require more information about the world (For example, the patrol enemy who navigates between a set of given points).
+Created a grid in MS Paint to help visualize the room layout before being coded into the room layout JSON. Each room can select from a "Room Layout" Enumeration, allowing for quickly designing the level from room to room and control the pacing and difficulty of the game. Rooms can currently only spawn in the charger and turret types of enemies (Currently I made a temporary implementation of turret for testing day). Talked to Jordan about how to get information to enemies that require more information about the world (For example, the patrol enemy who navigates between a set of given points).
 _____________________________________________________________________________________________________________________
 _____________________________________________________________________________________________________________________
 
 # Week 9 (4/6 - 4/12)
 
 ### Leehe
-
+Looked into some tutorials for creating the pop-up weapon UI, and trying to figure out how to implement it for our third person perspective instead of first person. Also spending time to find assets for sound and for the visuals for our boss.
 
 ### Jordan
 Merged in animation changes into the master branch. Spent lots of time on the AI presentation this week.
