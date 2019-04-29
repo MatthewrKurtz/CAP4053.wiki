@@ -17,8 +17,6 @@
 6. Travel through the rooms until meeting dungeon boss
 7. After defeating the dungeon boss, the player will move down into the next dungeon
 
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 1 (2/2 - 2/8)
 
@@ -31,8 +29,6 @@ Completed prototypes for three basic enemy AI. These AI include a standard charg
 ### Leehe
 Created basic two rooms, still figuring out a way to transition between rooms. I will be looking into a way to create an anchor in each room, and once the main character steps into the next room, the camera will switch to that anchor. I am also looking into a way to block off the rooms exit until a switch is stepped on. This will make it easier to create the condition to open the door once all enemies in the room are killed. I will continue designing basic rooms with different kinds of exits.
 
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 2 (2/9 - 2/15)
 
@@ -49,8 +45,6 @@ Talked with Matt about making the Enemy Blueprint and the Projectile Blueprint m
 ### Leehe
 Still struggling to work with the camera, but getting a hang of getting some transition to work. Need to have an event happen upon collision with a sort of trigger, so that when the player crosses to another room, the camera moves. Also trying to get a basic default class for rooms to make room spawning easier.
 
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 3 (2/16 - 2/22)
 
@@ -63,8 +57,6 @@ Completed the generic enemy and expanded on the capabilities of the original ene
 ### Matthew
 Started work on Boss Ai, Worked on UI to display which guns you can switch to. Planned out classes and structures to be used for data driven development implementation. 
 
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 3 (2/23 - 3/1)
 
@@ -105,10 +97,6 @@ Created Health Potion Pickup that restores x amount of health to the player when
 
 
 
-
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
-
 # Week 4 (3/2 - 3/8)
 
 ### Leehe
@@ -126,8 +114,6 @@ Assisted with merging issues on gitHub.
 Handled github merge conflicts, github doesn't like working with blueprints, so all casting nodes had to be manually replaced, as well as any variable defaults that are necessary. Created "Cheat Codes" to give the player health and switch to different weapons for testing and demonstration purposes.
 
 
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 5 (3/9 - 3/15)
 SPRING BREAKKKK
@@ -143,8 +129,6 @@ Attempted to convert blueprint files into C++ equivalent. Learning C++ with the 
 
 TL;DR: Attempted to convert to C++ to work, but didn't have the time or resources to make it happen.
 
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 6 (3/16 - 3/22)
 
@@ -158,8 +142,6 @@ Found new methodology for our source control that I believe will work for the re
 ### Matthew
 Changed rooms from being all individual subclasses with each door combination into a single class which can change which doors open based on an enumeration. Also changed the weapon pickups, which had the same subclass implementation as rooms, into a single class whose properties change based on an enumeration of which type of weapon pickup it is (Shotgun, Assault Rifle, Charge Shot, etc.). 
 
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 7 (3/23 - 3/29)
 
@@ -178,13 +160,11 @@ Additionally learned if it is feasible to bring a mixamo character into Unreal. 
 
 Rooms now have a "Grid" of points which are all the locations in which something can be spawned. Is currently an 11x11 grid (An odd number so we can put something exactly in the middle if desired). 
 Rooms and Items are now data driven utilitizing Unreal's Data Tables. Relevant properties that can be changed for weapons are: Damage, Fire Rate, Spread, and Projectile Type. Items can be given a value, and specified which type of item they are (Either health potion or one of the various weapon pickups) can change their value (For health pickups, this changes the amount of health that is restored) and what the type of item they drop is.
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 8 (3/30 - 4/5)
 
 ### Leehe
-Created a more visually pleasing static mesh for each room that also fits the whole camera sight. Used the dungeon assets pack. Also created the lose state UI and implemented it to appear when the player dies. Ran into a strange bug where when you use the pause menu, the health and score UI widget disappears.
+Created a more visually pleasing static mesh for each room that also fits the whole camera sight. Used the [dungeon asset pack](https://www.unrealengine.com/marketplace/en-US/slug/top-down-multistory-dungeons). Also created the lose state UI and implemented it to appear when the player dies. Ran into a strange bug where when you use the pause menu, the health and score UI widget disappears.
 
 
 ### Jordan
@@ -202,7 +182,6 @@ Testing day was awesome! Did not get to add all my changes, but was psyched to h
 Implemented data driven rooms with data tables, we are now able to create an entire room through a JSON file. Created numerous room layouts for testing day in order to demonstrate the key points of the game. 
 Created a grid in MS Paint to help visualize the room layout before being coded into the room layout JSON. Each room can select from a "Room Layout" Enumeration, allowing for quickly designing the level from room to room and control the pacing and difficulty of the game. Rooms can currently only spawn in the charger and turret types of enemies (Currently I made a temporary implementation of turret for testing day). Talked to Jordan about how to get information to enemies that require more information about the world (For example, the patrol enemy who navigates between a set of given points).
 _____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 9 (4/6 - 4/12)
 
@@ -213,16 +192,14 @@ Looked into some tutorials for creating the pop-up weapon UI, and trying to figu
 Merged in animation changes into the master branch. Spent lots of time on the AI presentation this week.
 
 ### Matthew
-Added in obstacles and destructable obstacles that have a chance to drop health potions
+Added in obstacles and destructible obstacles that have a chance to drop health potions
 
-_____________________________________________________________________________________________________________________
-_____________________________________________________________________________________________________________________
 
 # Week 9 (4/13 - 4/19)
 
 ### Leehe
-Found super cool sword and FX assets, and ended up implementing them as the boss's visual. Updated the user interface with some general fixes (ex. making sure the pause menu doesn't remove the status HUD, and making sure the HUD isn't visible on the win or lose screen). Also added controller compatibility to the main menu and pause menu, so that now it is not accessible by only mouse. 
-[New Boss Who Dis](https://imgur.com/y4YPTWh)
+Found a super cool [sword pack](https://www.unrealengine.com/marketplace/en-US/slug/infinity-blade-weapons) and [FX pack](https://www.unrealengine.com/marketplace/en-US/slug/a36bac8b05004e999dd4b1d332501f49), and ended up implementing them as the boss's visual. Updated the user interface with some general fixes (ex. making sure the pause menu doesn't remove the status HUD, and making sure the HUD isn't visible on the win or lose screen). Also found a great [music collection](https://www.unrealengine.com/marketplace/en-US/slug/mega-game-music-collection).
+[New Boss](https://imgur.com/y4YPTWh)
 
 ### Jordan
 Created audio manager and loaded all sounds for various actions in the game.
@@ -233,6 +210,7 @@ Worked on bug fixes, started work on switching enemy ai to behavior trees.
 # Week 9 (4/20 - 4/26)
 
 ### Leehe
+Added controller compatibility to the main menu and pause menu, so that now it is not accessible by only mouse. Playtested the game a bit more, and did a couple of more hot fixes.
 
 ### Jordan
 Final game hot fixes. Fixed animation error, minimap addition, new room layouts, playtesting as well!
