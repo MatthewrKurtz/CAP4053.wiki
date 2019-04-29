@@ -225,6 +225,6 @@ Found super cool sword and FX assets, and ended up implementing them as the boss
 [New Boss Who Dis](https://imgur.com/y4YPTWh)
 
 ### Jordan
-
+Fixed animation error, minimap addition, new room layouts, playtesting as well!
 
 ### Matthew
