@@ -228,6 +228,7 @@ Found super cool sword and FX assets, and ended up implementing them as the boss
 Created audio manager and loaded all sounds for various actions in the game.
 
 ### Matthew
+Worked on bug fixes, started work on switching enemy ai to behavior trees.
 
 # Week 9 (4/20 - 4/26)
 
@@ -237,3 +238,4 @@ Created audio manager and loaded all sounds for various actions in the game.
 Final game hot fixes. Fixed animation error, minimap addition, new room layouts, playtesting as well!
 
 ### Matthew
+Added more room layouts, switched enemy ai logic to behavior trees, created a new level design that uses the new room layouts. General bug fixes, play testing and game balance.
