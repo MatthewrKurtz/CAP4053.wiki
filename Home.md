@@ -8,6 +8,8 @@
 * Each dungeon has a BIG BOI boss at the end of the dungeon
 * Beat all 7 of the seven deadly sins and the devil to win
 
+Gameplay video: https://youtu.be/JGRu4ZSDSmw
+
 ## First Playable Presentation
 1. Spawn in dungeon entrance
 2. Go through door to next room
@@ -217,3 +219,5 @@ Final game hot fixes. Fixed animation error, minimap addition, new room layouts,
 
 ### Matthew
 Added more room layouts, switched enemy ai logic to behavior trees, created a new level design that uses the new room layouts. General bug fixes, play testing and game balance.
+
+Gameplay Video: https://youtu.be/JGRu4ZSDSmw
