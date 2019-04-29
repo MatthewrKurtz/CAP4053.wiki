@@ -225,6 +225,15 @@ Found super cool sword and FX assets, and ended up implementing them as the boss
 [New Boss Who Dis](https://imgur.com/y4YPTWh)
 
 ### Jordan
-Fixed animation error, minimap addition, new room layouts, playtesting as well!
+Created audio manager and loaded all sounds for various actions in the game.
+
+### Matthew
+
+# Week 9 (4/20 - 4/26)
+
+### Leehe
+
+### Jordan
+Final game hot fixes. Fixed animation error, minimap addition, new room layouts, playtesting as well!
 
 ### Matthew
