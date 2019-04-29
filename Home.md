@@ -221,7 +221,8 @@ ________________________________________________________________________________
 # Week 9 (4/13 - 4/19)
 
 ### Leehe
-
+Found super cool sword and FX assets, and ended up implementing them as the boss's visual. Updated the user interface with some general fixes (ex. making sure the pause menu doesn't remove the status HUD, and making sure the HUD isn't visible on the win or lose screen). Also added controller compatibility to the main menu and pause menu, so that now it is not accessible by only mouse. 
+[New Boss Who Dis](https://imgur.com/y4YPTWh)
 
 ### Jordan
 
